@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>童心简法派</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ✅ 百度统计（替换 ID） -->
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?替换为你的ID";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+<style>
+/* ========== 基础样式 ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background-color: #f5f5f5;
+  overflow-x: hidden;
+}
+
+.phone-container {
+  max-width: 400px;
+  margin: 0 auto;
+  background: #000;
+  border-radius: 40px;
+  padding: 10px;
+  min-height: 100vh;
+}
+
+.screen {
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.status-bar {
+  height: 30px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 15px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 20px;
+  position: relative;
+}
+
+/* ========== Page-1: 春天主题 ========== */
+.page-1 {
+  background: url('images/bg-page1.png') center/cover no-repeat;
+  background-attachment: fixed;
+}
+
+.page-1::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.1);
+  pointer-events: none;
+}
+
+/* ========== Page-2: 夏日营地主题 ========== */
+.page-2 {
+  background: url('images/bg-page2.png') center/cover no-repeat;
+  background-attachment: fixed;
+}
+
+.page-2::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.05);
+  pointer-events: none;
+}
+
+/* ========== Page-3: 孟菲斯风格深色背景 ========== */
+.page-3 {
+  background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 孟菲斯风格 SVG 背景装饰 */
+.page-3::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" preserveAspectRatio="none"><defs><style>.dot{fill-opacity:0.2;}.circle{fill-opacity:0.15;stroke-width:2;stroke-opacity:0.1;}.line{stroke-opacity:0.15;stroke-width:3;}</style></defs><!-- 金黄大圆 --><circle cx="50" cy="80" r="80" class="circle" fill="%23FFD700" stroke="%23FFD700"/><circle cx="350" cy="150" r="60" class="circle" fill="%2300D9FF" stroke="%2300D9FF"/><circle cx="100" cy="700" r="70" class="circle" fill="%23FF6B9D" stroke="%23FF6B9D"/><!-- 波浪线 --><path d="M 0 250 Q 100 230 200 250 T 400 250" class="line" stroke="%2300D9FF" fill="none"/><path d="M 0 550 Q 100 530 200 550 T 400 550" class="line" stroke="%23FF6B9D" fill="none"/><!-- 三角形 --><polygon points="350,50 400,120 300,120" class="circle" fill="%23FFD700" stroke="%23FFD700"/><polygon points="50,600 100,650 0,650" class="circle" fill="%2300FF88" stroke="%2300FF88"/><!-- 矩形 --><rect x="30" y="400" width="50" height="50" class="circle" fill="%23FF6B9D" stroke="%23FF6B9D"/><rect x="320" y="500" width="60" height="40" class="circle" fill="%2300D9FF" stroke="%2300D9FF"/><!-- 随机小点 --><circle cx="80" cy="100" r="6" class="dot" fill="%23FFD700"/><circle cx="320" cy="200" r="5" class="dot" fill="%2300FF88"/><circle cx="150" cy="350" r="4" class="dot" fill="%23FF6B9D"/><circle cx="350" cy="350" r="7" class="dot" fill="%2300D9FF"/><circle cx="70" cy="500" r="5" class="dot" fill="%23FFD700"/><circle cx="280" cy="650" r="6" class="dot" fill="%2300FF88"/><circle cx="200" cy="750" r="4" class="dot" fill="%23FF6B9D"/><circle cx="380" cy="700" r="5" class="dot" fill="%2300D9FF"/><!-- 装饰线 --><line x1="0" y1="650" x2="100" y2="650" class="line" stroke="%23FFD700"/><line x1="300" y1="300" x2="400" y2="300" class="line" stroke="%2300D9FF"/></svg>');
+  background-size: cover;
+  background-position: center;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* 浮动动画装饰 */
+.page-3::after {
+  content: '';
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: radial-gradient(circle, #00FF88 0%, transparent 70%);
+  border-radius: 50%;
+  bottom: 20%;
+  right: 15%;
+  opacity: 0.3;
+  animation: float 4s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-20px) translateX(10px); }
+}
+
+/* 确保内容在装饰之上 */
+.page-3 > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* ========== 文本和内容样式 ========== */
+h1, h2 {
+  margin-bottom: 15px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.arrow {
+  width: 30px;
+  height: 30px;
+  border-right: 3px solid #333;
+  border-bottom: 3px solid #333;
+  transform: rotate(-45deg);
+  margin: 20px auto;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: rotate(-45deg) translateY(0); }
+  50% { transform: rotate(-45deg) translateY(10px); }
+}
+
+.page-3 .arrow {
+  border-color: #fff;
+}
+
+/* ========== 问卷样式 ========== */
+.question {
+  margin-bottom: 25px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.question-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #FFD700;
+}
+
+.question label {
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.question label:hover {
+  color: #00D9FF;
+  transform: translateX(5px);
+}
+
+.question input[type="radio"] {
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+/* ========== 按钮样式 ========== */
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #FFD700, #FF6B9D);
+  color: #000;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.5);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+/* ========== 响应式设计 ========== */
+@media (max-width: 480px) {
+  .phone-container {
+    border-radius: 20px;
+    padding: 5px;
+  }
+  
+  h1, h2 {
+    font-size: 24px;
+  }
+  
+  p {
+    font-size: 14px;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="phone-container">
+  <div class="screen">
+    <div class="status-bar">
+      <span>9:41</span>
+      <span>童心简法派</span>
+      <span>100%</span>
+    </div>
+
+    <div class="content">
+      <div class="page page-1">
+        <h1>童心<span style="color:#0066CC;">简法派</span></h1>
+        <p>踏着春天的气息</p>
+        <div class="arrow"></div>
+      </div>
+
+      <div class="page page-2">
+        <h1>儿童节 <b>MAX</b></h1>
+        <p>SUMMER CAMPING</p>
+        <div class="arrow"></div>
+      </div>
+
+      <div class="page page-3">
+        <h2>趣味问答</h2>
+
+        <div class="question">
+          <div class="question-title">问题一</div>
+          <label><input type="radio" name="q1"> A. 选项A</label>
+          <label><input type="radio" name="q1"> B. 选项B</label>
+          <label><input type="radio" name="q1"> C. 选项C</label>
+          <label><input type="radio" name="q1"> D. 选项D</label>
+        </div>
+
+        <div class="question">
+          <div class="question-title">问题二</div>
+          <label><input type="radio" name="q2"> A. 选项A</label>
+          <label><input type="radio" name="q2"> B. 选项B</label>
+          <label><input type="radio" name="q2"> C. 选项C</label>
+          <label><input type="radio" name="q2"> D. 选项D</label>
+        </div>
+
+        <div class="question">
+          <div class="question-title">问题三</div>
+          <label><input type="radio" name="q3"> A. 选项A</label>
+          <label><input type="radio" name="q3"> B. 选项B</label>
+          <label><input type="radio" name="q3"> C. 选项C</label>
+          <label><input type="radio" name="q3"> D. 选项D</label>
+        </div>
+
+        <button class="submit-btn">提交答案</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ✅ 扫码后自动进入第一页
+document.addEventListener('DOMContentLoaded', function () {
+  if (window.location.hash === '#page1') {
+    document.querySelector('.page-1').scrollIntoView({ block: 'start' });
+  }
+});
+</script>
+</body>
+</html>
